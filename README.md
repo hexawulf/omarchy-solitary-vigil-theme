@@ -2,14 +2,14 @@
 
 # Solitary Vigil — 孤燈守夜
 
-A dark purple theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a nocturnal rooftop scene over a misty megacity. It includes a standalone [Ghostty](https://ghostty.org/) theme, a steaming ramen pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout, and a 60 fps FFmpeg zoom intro.
+A dark purple theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a nocturnal rooftop scene over a misty megacity. It includes a 4K animated intro and wallpaper loop, a standalone [Ghostty](https://ghostty.org/) theme, and a steaming ramen pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-BFA4F5?style=flat-square&labelColor=120E1F)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark%20Violet-F3C46B?style=flat-square&labelColor=120E1F)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-68CED9?style=flat-square&labelColor=120E1F)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-82B6F0?style=flat-square&labelColor=120E1F)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Pixel%20Art-78C9A4?style=flat-square&labelColor=120E1F)](#fastfetch-layout)
-[![FFmpeg Zoom Effect](https://img.shields.io/badge/FFmpeg-Zoom%20Effect-EB9E52?style=flat-square&labelColor=120E1F)](#zoom-intro)
+[![4K Animated Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-EB9E52?style=flat-square&labelColor=120E1F)](#4k-animated-intro-and-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-9E92B8?style=flat-square&labelColor=120E1F)](LICENSE)
 
 </div>
@@ -30,15 +30,37 @@ Warm amber light pools across the puddles beside her. Far below, red beacons bli
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### Zoom intro
+### 4K animated intro and loop
 
-Omarchy plays `backgrounds/intros/01-solitary-vigil.mp4` automatically on login and theme switches. The 2560x1440 video runs for 5 seconds at 60 fps (`300` frames, no audio, `4.4 MB`). It eases out from `1.12x` around Lin-09 and her brass lantern onto the exact static wallpaper frame with no visual jump.
+Warm steam curls upward from Lin-09's hot ramen bowl into the dark violet air. Her lower mechanical legs and boots sway gently over the wet concrete ledge while the caged brass lantern flickers softly across the puddle beside her. Her head stays lowered over the noodles, and the sky, crescent planet, and pyramidal skyline stay still.
 
-![FFmpeg ease-out zoom intro preview](screenshots/zoom-preview.webp)
+The same 3840x2160 video (`24 fps`, `8 seconds`, no audio, `5.0 MB`) runs as both the boot intro and the live wallpaper loop. It starts and ends on the exact still wallpaper. You can [disable or enable the animated wallpaper](#disable-or-enable-the-animated-wallpaper) with one command.
+
+![4K animated wallpaper preview](screenshots/loop-preview.webp)
 
 ### Palette card
 
 ![Solitary Vigil palette card](screenshots/palette.png)
+
+## Disable or enable the animated wallpaper
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
+
+**Power use:** The animated wallpaper plays all the time, like the ones in the stock Omarchy themes. It stops behind a fullscreen window. On a desktop with a GeForce RTX 2080 Ti, the graphics card used about 90 W with the animation and about 50 W with the still wallpaper. Other graphics cards can differ. The [Omarchy manual](https://github.com/omacom/omarchy/blob/HEAD/manual/40-backgrounds.md) says that laptops on battery show the still wallpaper.
 
 ## Color palette
 
@@ -92,7 +114,7 @@ Primary body text reaches `13.43:1` on the canvas, which passes WCAG 2.1 AAA. Se
 
 This repository contains zero denied executable root files (`*.lua`, `alacritty.toml`, `foot.ini`, `ghostty.conf`, `kitty.conf`, `vscode.json`) and zero shell or Python scripts. Omarchy 4.6 generates every app config directly from `colors.toml`.
 
-A Marketplace install checks out only the core files (`colors.toml`, `backgrounds/`, `backgrounds/intros/`, `preview.png`, `README.md`, and `LICENSE`). Those files render the complete dark purple desktop on their own. The optional Ghostty and Fastfetch data files live under `extras/`, and all helper scripts live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras).
+A Marketplace install checks out only the core files (`colors.toml`, `backgrounds/`, `backgrounds/intros/`, `backgrounds/loops/`, `preview.png`, `README.md`, and `LICENSE`). Those files render the complete dark purple desktop on their own. The optional Ghostty and Fastfetch data files live under `extras/`, and all helper scripts live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras).
 
 | Path | Content |
 |---|---|
@@ -101,11 +123,12 @@ A Marketplace install checks out only the core files (`colors.toml`, `background
 | `btop.theme` | Matching dusky-purple, cyan, lilac, and lantern-gold gradients for btop |
 | `chromium.theme` | Browser frame RGB (`18,14,31`) matching `dark_background` |
 | `backgrounds/01-solitary-vigil.jpeg` | Source wallpaper, 2688x1512 (16:9) |
-| `backgrounds/intros/01-solitary-vigil.mp4` | 60 fps ease-out zoom intro, 2560x1440, 5 seconds, no audio |
+| `backgrounds/intros/01-solitary-vigil.mp4` | 4K animated intro, 3840x2160, 24 fps, 8 seconds, no audio |
+| `backgrounds/loops/01-solitary-vigil.mp4` | 4K animated wallpaper loop, 3840x2160, 24 fps, 8 seconds, no audio |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/solitary-vigil` | Standalone Ghostty 16-color theme matching `colors.toml` 1:1 |
 | `extras/fastfetch/` | Full and compact steaming-ramen pixel-art Fastfetch layouts (data only) |
-| `screenshots/` | Desktop hero, coding, tiled workflow, zoom WebP preview, and palette card |
+| `screenshots/` | Desktop hero, coding, tiled workflow, loop WebP preview, and palette card |
 
 ## Installation
 
@@ -174,9 +197,11 @@ For smaller terminals or half-screen laptop windows (61 columns by 18 rows), add
 
 The script saves your prior layout as `default.jsonc` and restores it when you switch to a theme without a custom layout.
 
-### Re-render the zoom intro in 4K
+### Animated intro and loop
 
-The 2560x1440 intro plays automatically after you install the theme. To render a 4K version with `ffmpeg`, run:
+Omarchy plays `backgrounds/intros/01-solitary-vigil.mp4` automatically on login and theme switches, then hands off to `backgrounds/loops/01-solitary-vigil.mp4`. You do not need an extra install step.
+
+If you prefer a subtle 60 fps camera zoom intro instead, render one with `render-intro.sh` (requires `ffmpeg`):
 
 ```bash
 ./render-intro.sh solitary-vigil --res 3840x2160
@@ -192,6 +217,8 @@ To disable all Omarchy boot and theme intros, run `omarchy theme bg intro disabl
 ```
 
 ## Credits and license
+
+Google Veo 3.1 generated the 1080p motion clip from the wallpaper, composited onto a Lanczos 4K wallpaper canvas with optical-flow loop blending.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org/), [Ghostty](https://ghostty.org/), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch).
 

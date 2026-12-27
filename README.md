@@ -2,14 +2,14 @@
 
 # Solitary Vigil — 孤燈守夜
 
-A dark purple theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a nocturnal rooftop scene over a misty megacity. It includes a 4K animated intro and wallpaper loop, a standalone [Ghostty](https://ghostty.org/) theme, and a steaming ramen pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
+A dark purple theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a nocturnal rooftop scene over a misty megacity. It includes a 4K zoom intro, a 4K animated wallpaper loop, a standalone [Ghostty](https://ghostty.org/) theme, and a steaming ramen pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-BFA4F5?style=flat-square&labelColor=120E1F)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark%20Violet-F3C46B?style=flat-square&labelColor=120E1F)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-68CED9?style=flat-square&labelColor=120E1F)](#color-palette)
-[![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-82B6F0?style=flat-square&labelColor=120E1F)](#ghostty-theme)
+[![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-92CFFE?style=flat-square&labelColor=120E1F)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Pixel%20Art-78C9A4?style=flat-square&labelColor=120E1F)](#fastfetch-layout)
-[![4K Animated Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-EB9E52?style=flat-square&labelColor=120E1F)](#4k-animated-intro-and-loop)
+[![4K Animated Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-EB9E52?style=flat-square&labelColor=120E1F)](#4k-zoom-intro-and-animated-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-9E92B8?style=flat-square&labelColor=120E1F)](LICENSE)
 
 </div>
@@ -30,11 +30,11 @@ Warm amber light pools across the puddles beside her. Far below, red beacons bli
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### 4K animated intro and loop
+### 4K zoom intro and animated loop
 
-Warm steam curls upward from Lin-09's hot ramen bowl into the dark violet air. Her lower mechanical legs and boots sway gently over the wet concrete ledge while the caged brass lantern flickers softly across the puddle beside her. Her head stays lowered over the noodles, and the sky, crescent planet, and pyramidal skyline stay still.
+On login or a theme switch, a 3840x2160 intro (`60 fps`, `5 seconds`, no audio, `5.5 MB`) zooms out from Lin-09 and the brass lantern to the full rooftop frame. It ends on the exact still wallpaper and hands off directly to the live loop.
 
-The same 3840x2160 video (`24 fps`, `8 seconds`, no audio, `5.0 MB`) runs as both the boot intro and the live wallpaper loop. It starts and ends on the exact still wallpaper. You can [disable or enable the animated wallpaper](#disable-or-enable-the-animated-wallpaper) with one command.
+In the 3840x2160 animated loop (`24 fps`, `8 seconds`, no audio, `4.2 MB`), warm steam curls upward from Lin-09's hot ramen bowl into the dark violet air. Her lower mechanical legs and boots sway gently over the wet concrete ledge while the caged brass lantern flickers softly across the puddle beside her. Her head stays lowered over the noodles, and the sky, crescent planet, and pyramidal skyline stay still. You can [disable or enable the animated wallpaper](#disable-or-enable-the-animated-wallpaper) with one command.
 
 ![4K animated wallpaper preview](screenshots/loop-preview.webp)
 
@@ -66,7 +66,7 @@ The switch works for every Omarchy theme with an animated wallpaper. It stays se
 
 Every token comes from regional pigment samples of the wallpaper. Deep midnight plum (`#120E1F`) anchors the top bar and recessed chrome. Terminals and shell popups use a lighter dusky-purple canvas (`#1F1932`, `OKLCH L=0.234`) so long coding sessions stay clear without flat black.
 
-Primary body text reaches `13.43:1` on the canvas, which passes WCAG 2.1 AAA. Selected text reaches `9.41:1` on its moonlit violet wash (`1.64:1` against the canvas). All six normal ANSI colors pass AA (`5.04:1` minimum) with a `41.4` degree minimum OKLCH hue separation. Top-bar accent (`8.88:1`) and muted labels (`6.55:1`) also pass AA.
+Primary body text reaches `13.43:1` on the canvas, which passes WCAG 2.1 AAA. Selected text reaches `9.41:1` on its moonlit violet wash (`1.64:1` against the canvas). All six normal ANSI colors pass AA (`5.79:1` minimum) with a `41.4` degree minimum OKLCH hue separation. Top-bar accent (`8.88:1`) and muted labels (`6.55:1`) also pass AA.
 
 ### Surfaces, text, and borders
 
@@ -95,7 +95,7 @@ Primary body text reaches `13.43:1` on the canvas, which passes WCAG 2.1 AAA. Se
 | `1` | Red | `#FE6270` | `oklch(0.700 0.1898 18.2)` | 5.79:1 | 6.49:1 | Distant spire aviation beacon |
 | `2` | Green | `#78C9A4` | `oklch(0.773 0.0967 163.3)` | 8.60:1 | 9.64:1 | Jacket olive-mint and transit glow |
 | `3` | Yellow | `#F3C46B` | `oklch(0.844 0.1200 81.9)` | 10.39:1 | 11.66:1 | Caged brass lantern core |
-| `4` | Blue | `#4391D7` | `oklch(0.640 0.1304 248.4)` | 5.04:1 | 5.66:1 | Twilight skyline sapphire |
+| `4` | Blue | `#5B9CDB` | `oklch(0.676 0.1153 249.2)` | 5.81:1 | 6.52:1 | Twilight skyline sapphire |
 | `5` | Magenta | `#BFA4F5` | `oklch(0.772 0.1166 299.0)` | 7.92:1 | 8.88:1 | Alien planet crescent lilac |
 | `6` | Cyan | `#68CED9` | `oklch(0.794 0.0961 204.7)` | 9.18:1 | 10.30:1 | Megacity canyon highway trail |
 | `7` | White | `#E8E3F2` | `oklch(0.924 0.0208 301.1)` | 13.43:1 | 15.07:1 | Moonlit lilac-ivory (`foreground`) |
@@ -103,7 +103,7 @@ Primary body text reaches `13.43:1` on the canvas, which passes WCAG 2.1 AAA. Se
 | `9` | Bright red | `#FA959E` | `oklch(0.777 0.1217 14.6)` | 7.93:1 | 8.89:1 | Bright spire beacon crimson |
 | `10` | Bright green | `#94DCB9` | `oklch(0.837 0.0876 162.7)` | 10.61:1 | 11.91:1 | Pale rain-mist mint |
 | `11` | Bright yellow | `#FAD88E` | `oklch(0.895 0.0999 85.8)` | 12.29:1 | 13.78:1 | Lantern filament highlight |
-| `12` | Bright blue | `#82B6F0` | `oklch(0.762 0.1003 251.8)` | 7.96:1 | 8.93:1 | Bright twilight periwinkle |
+| `12` | Bright blue | `#92CFFE` | `oklch(0.830 0.0911 242.3)` | 10.12:1 | 11.35:1 | Bright twilight sky azure |
 | `13` | Bright magenta | `#D4C0FA` | `oklch(0.844 0.0824 300.4)` | 10.23:1 | 11.48:1 | Bright crescent lavender |
 | `14` | Bright cyan | `#88DFE8` | `oklch(0.852 0.0849 204.2)` | 11.07:1 | 12.42:1 | Bright canyon neon mist |
 | `15` | Bright white | `#F6F3FC` | `oklch(0.969 0.0123 301.3)` | 15.40:1 | 17.27:1 | Steaming ramen highlight |
@@ -123,7 +123,7 @@ A Marketplace install checks out only the core files (`colors.toml`, `background
 | `btop.theme` | Matching dusky-purple, cyan, lilac, and lantern-gold gradients for btop |
 | `chromium.theme` | Browser frame RGB (`18,14,31`) matching `dark_background` |
 | `backgrounds/01-solitary-vigil.jpeg` | Source wallpaper, 2688x1512 (16:9) |
-| `backgrounds/intros/01-solitary-vigil.mp4` | 4K animated intro, 3840x2160, 24 fps, 8 seconds, no audio |
+| `backgrounds/intros/01-solitary-vigil.mp4` | 4K zoom intro, 3840x2160, 60 fps, 5 seconds, no audio |
 | `backgrounds/loops/01-solitary-vigil.mp4` | 4K animated wallpaper loop, 3840x2160, 24 fps, 8 seconds, no audio |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/solitary-vigil` | Standalone Ghostty 16-color theme matching `colors.toml` 1:1 |
@@ -201,10 +201,10 @@ The script saves your prior layout as `default.jsonc` and restores it when you s
 
 Omarchy plays `backgrounds/intros/01-solitary-vigil.mp4` automatically on login and theme switches, then hands off to `backgrounds/loops/01-solitary-vigil.mp4`. You do not need an extra install step.
 
-If you prefer a subtle 60 fps camera zoom intro instead, render one with `render-intro.sh` (requires `ffmpeg`):
+To render the zoom intro in another size, run `render-intro.sh` (requires `ffmpeg`):
 
 ```bash
-./render-intro.sh solitary-vigil --res 3840x2160
+./render-intro.sh solitary-vigil --res 2560x1440
 ```
 
 To disable all Omarchy boot and theme intros, run `omarchy theme bg intro disable`.

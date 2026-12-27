@@ -35,7 +35,7 @@ theme[proc_misc]="#68ced9"
 # CPU, Memory, Network, Proc box outline colors
 theme[cpu_box]="#bfa4f5"
 theme[mem_box]="#68ced9"
-theme[net_box]="#4391d7"
+theme[net_box]="#5b9cdb"
 theme[proc_box]="#f3c46b"
 
 # Box divider line and small boxes line color
@@ -48,23 +48,23 @@ theme[temp_end]="#fe6270"
 
 # CPU graph colors (cyan -> blue -> magenta)
 theme[cpu_start]="#68ced9"
-theme[cpu_mid]="#4391d7"
+theme[cpu_mid]="#5b9cdb"
 theme[cpu_end]="#bfa4f5"
 
 # Mem/Disk free meter (green -> cyan -> blue)
 theme[free_start]="#78c9a4"
 theme[free_mid]="#68ced9"
-theme[free_end]="#4391d7"
+theme[free_end]="#5b9cdb"
 
 # Mem/Disk cached meter (blue -> magenta -> yellow)
-theme[cached_start]="#4391d7"
+theme[cached_start]="#5b9cdb"
 theme[cached_mid]="#bfa4f5"
 theme[cached_end]="#f3c46b"
 
 # Mem/Disk available meter (bright green -> bright cyan -> bright blue)
 theme[available_start]="#94dcb9"
 theme[available_mid]="#88dfe8"
-theme[available_end]="#82b6f0"
+theme[available_end]="#92cffe"
 
 # Mem/Disk used meter (yellow -> orange -> red)
 theme[used_start]="#f3c46b"
@@ -73,7 +73,7 @@ theme[used_end]="#fe6270"
 
 # Download graph colors (cyan -> blue -> magenta)
 theme[download_start]="#68ced9"
-theme[download_mid]="#4391d7"
+theme[download_mid]="#5b9cdb"
 theme[download_end]="#bfa4f5"
 
 # Upload graph colors (brown -> orange -> yellow)
@@ -92,6 +92,6 @@ theme[gradient_color_1]="#2a2242"
 theme[gradient_color_2]="#45386c"
 theme[gradient_color_3]="#463969"
 theme[gradient_color_4]="#68ced9"
-theme[gradient_color_5]="#4391d7"
+theme[gradient_color_5]="#5b9cdb"
 theme[gradient_color_6]="#bfa4f5"
 theme[gradient_color_7]="#f3c46b"

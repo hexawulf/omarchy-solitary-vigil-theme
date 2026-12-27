@@ -2,14 +2,14 @@
 
 # Solitary Vigil — 孤燈守夜
 
-A dark purple theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a nocturnal rooftop scene over a misty megacity. It includes a 4K zoom intro, a 4K animated wallpaper loop, a standalone [Ghostty](https://ghostty.org/) theme, and a steaming ramen pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
+A dark purple theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a nocturnal rooftop scene over a misty megacity. It includes a 4K arrival intro, a 4K animated wallpaper loop with drifting night clouds, a standalone [Ghostty](https://ghostty.org/) theme, and a steaming ramen pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-BFA4F5?style=flat-square&labelColor=120E1F)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark%20Violet-F3C46B?style=flat-square&labelColor=120E1F)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-68CED9?style=flat-square&labelColor=120E1F)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-92CFFE?style=flat-square&labelColor=120E1F)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Pixel%20Art-78C9A4?style=flat-square&labelColor=120E1F)](#fastfetch-layout)
-[![4K Animated Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-EB9E52?style=flat-square&labelColor=120E1F)](#4k-zoom-intro-and-animated-loop)
+[![4K Animated Loop](https://img.shields.io/badge/Wallpaper-4K%20Intro%20%26%20Loop-EB9E52?style=flat-square&labelColor=120E1F)](#4k-arrival-intro-and-animated-loop)
 [![MIT License](https://img.shields.io/badge/License-MIT-9E92B8?style=flat-square&labelColor=120E1F)](LICENSE)
 
 </div>
@@ -30,13 +30,15 @@ Warm amber light pools across the puddles beside her. Far below, red beacons bli
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### 4K zoom intro and animated loop
+### 4K arrival intro and animated loop
 
-On login or a theme switch, a 3840x2160 intro (`60 fps`, `5 seconds`, no audio, `5.5 MB`) zooms out from Lin-09 and the brass lantern to the full rooftop frame. It ends on the exact still wallpaper and hands off directly to the live loop.
+On login or a theme switch, the 3840x2160 arrival intro (`24 fps`, `8 seconds`, no audio, `5.4 MB`) opens on the empty wet rooftop beside the glowing brass lantern. Lin-09 walks onto the ledge with her steaming ramen bowl and sits down. She swings her mechanical legs over the drop, takes a bite of noodles, and settles into the exact wallpaper pose.
 
-In the 3840x2160 animated loop (`24 fps`, `8 seconds`, no audio, `4.2 MB`), warm steam curls upward from Lin-09's hot ramen bowl into the dark violet air. Her lower mechanical legs and boots sway gently over the wet concrete ledge while the caged brass lantern flickers softly across the puddle beside her. Her head stays lowered over the noodles, and the sky, crescent planet, and pyramidal skyline stay still. You can [disable or enable the animated wallpaper](#disable-or-enable-the-animated-wallpaper) with one command.
+The intro hands off directly into the 3840x2160 animated loop (`24 fps`, `8 seconds`, no audio, `4.8 MB`). Soft dark-violet clouds drift across the night sky past the crescent planet. Warm steam curls upward from the ramen bowl, her boots sway slightly over the ledge, and the brass lantern flickers across the wet concrete. You can [disable or enable the animated wallpaper](#disable-or-enable-the-animated-wallpaper) with one command.
 
-![4K animated wallpaper preview](screenshots/loop-preview.webp)
+| 4K arrival intro (plays once) | 4K drifting-cloud loop (plays continuously) |
+|---|---|
+| ![4K rooftop arrival intro preview](screenshots/intro-preview.webp) | ![4K animated wallpaper loop preview](screenshots/loop-preview.webp) |
 
 ### Palette card
 
@@ -123,12 +125,12 @@ A Marketplace install checks out only the core files (`colors.toml`, `background
 | `btop.theme` | Matching dusky-purple, cyan, lilac, and lantern-gold gradients for btop |
 | `chromium.theme` | Browser frame RGB (`18,14,31`) matching `dark_background` |
 | `backgrounds/01-solitary-vigil.jpeg` | Source wallpaper, 2688x1512 (16:9) |
-| `backgrounds/intros/01-solitary-vigil.mp4` | 4K zoom intro, 3840x2160, 60 fps, 5 seconds, no audio |
-| `backgrounds/loops/01-solitary-vigil.mp4` | 4K animated wallpaper loop, 3840x2160, 24 fps, 8 seconds, no audio |
+| `backgrounds/intros/01-solitary-vigil.mp4` | 4K arrival intro, 3840x2160, 24 fps, 8 seconds, no audio |
+| `backgrounds/loops/01-solitary-vigil.mp4` | 4K drifting-cloud loop, 3840x2160, 24 fps, 8 seconds, no audio |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/solitary-vigil` | Standalone Ghostty 16-color theme matching `colors.toml` 1:1 |
 | `extras/fastfetch/` | Full and compact steaming-ramen pixel-art Fastfetch layouts (data only) |
-| `screenshots/` | Desktop hero, coding, tiled workflow, loop WebP preview, and palette card |
+| `screenshots/` | Desktop hero, coding, tiled workflow, intro and loop WebP previews, and palette card |
 
 ## Installation
 
@@ -201,10 +203,10 @@ The script saves your prior layout as `default.jsonc` and restores it when you s
 
 Omarchy plays `backgrounds/intros/01-solitary-vigil.mp4` automatically on login and theme switches, then hands off to `backgrounds/loops/01-solitary-vigil.mp4`. You do not need an extra install step.
 
-To render the zoom intro in another size, run `render-intro.sh` (requires `ffmpeg`):
+To replace the arrival intro with a 60 fps camera zoom intro instead, run `render-intro.sh` (requires `ffmpeg`):
 
 ```bash
-./render-intro.sh solitary-vigil --res 2560x1440
+./render-intro.sh solitary-vigil --res 3840x2160
 ```
 
 To disable all Omarchy boot and theme intros, run `omarchy theme bg intro disable`.
@@ -218,7 +220,7 @@ To disable all Omarchy boot and theme intros, run `omarchy theme bg intro disabl
 
 ## Credits and license
 
-Google Veo 3.1 generated the 1080p motion clip from the wallpaper, composited onto a Lanczos 4K wallpaper canvas with optical-flow loop blending.
+Google Veo 3.1 generated the 1080p arrival intro and loop clips from the wallpaper, composited onto a Lanczos 4K wallpaper canvas with optical-flow landing and periodic drifting-cloud layers.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org/), [Ghostty](https://ghostty.org/), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch).
 

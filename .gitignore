@@ -1,0 +1,9 @@
+# Ignore draft renders and non-theme media outside backgrounds/intros and backgrounds/loops
+extras/**/*.mp4
+*.mkv
+*.mov
+*.part.mp4
+*.swp
+*.swo
+*~
+.DS_Store

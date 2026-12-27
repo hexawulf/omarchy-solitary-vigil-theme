@@ -1,0 +1,133 @@
+# Solitary Vigil (孤燈守夜) — Omarchy Shell surface tokens
+# Deep midnight-plum top bar, dusky-purple panels, moonlit lilac focus borders,
+# and warm lantern-gold highlights.
+
+[bar]
+background = "#120e1f"
+background-alpha = 0.88
+text = "#e8e3f2"
+active = "#bfa4f5"
+scale-with-font = true
+size-horizontal = 26
+size-vertical = 28
+
+[hyprland]
+active-border = "rgba(bfa4f5ee) rgba(f3c46bee) 45deg"
+active-border-foreground = "#bfa4f5"
+
+[controls]
+normal-color = "#e8e3f2"
+normal-fill-alpha = 0.05
+normal-border = "#463969"
+normal-border-width = 1
+normal-border-alpha = 0.65
+hover-cursor-color = "#d4c0fa"
+hover-cursor-fill-alpha = 0.14
+hover-cursor-border = "#bfa4f5"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.72
+focus-color = "#bfa4f5"
+focus-fill-alpha = 0.16
+focus-border = "#bfa4f5"
+focus-border-width = 1
+focus-border-alpha = 0.88
+selected-color = "#f3c46b"
+selected-fill-alpha = 0.20
+selected-border = "#bfa4f5"
+selected-border-width = 1
+selected-border-alpha = 0.82
+pressed-fill-alpha = 0.28
+selection-fill-alpha = 0.40
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background = "#1f1932"
+background-alpha = 0.94
+text = "#e8e3f2"
+border = "#bfa4f5"
+border-alpha = 0.95
+border-width = 1
+
+[tooltip]
+background = "#2a2242"
+background-alpha = 0.96
+text = "#e8e3f2"
+border = "#463969"
+border-alpha = 0.95
+
+[notifications]
+background = "#1f1932"
+background-alpha = 0.94
+text = "#e8e3f2"
+border = "#bfa4f5"
+border-alpha = 0.95
+border-width = 2
+countdown = "#f3c46b"
+
+[launcher]
+background = "#1f1932"
+background-alpha = 0.94
+text = "#e8e3f2"
+border = "#bfa4f5"
+border-alpha = 0.95
+scrim = "#0b0814"
+scrim-alpha = 0.55
+selected-background = "#45386c"
+selected-background-alpha = 0.95
+selected-text = "#f6f3fc"
+selected-border = "#bfa4f5"
+selected-border-alpha = 0.90
+
+[menu]
+background = "#1f1932"
+background-alpha = 0.95
+text = "#e8e3f2"
+border = "#bfa4f5"
+border-alpha = 0.90
+scrim = "#0b0814"
+scrim-alpha = 0.50
+selected-background = "#45386c"
+selected-background-alpha = 0.95
+selected-text = "#f6f3fc"
+selected-border = "#bfa4f5"
+selected-border-alpha = 0.88
+
+[polkit]
+background = "#1f1932"
+background-alpha = 0.95
+text = "#e8e3f2"
+text-error = "#f27983"
+border = "#bfa4f5"
+border-error = "#f27983"
+border-alpha = 1.0
+scrim = "#0b0814"
+scrim-alpha = 0.55
+accent = "#bfa4f5"
+
+[lock]
+background = "#1f1932"
+background-alpha = 0.88
+text = "#e8e3f2"
+placeholder = "#9e92b8"
+text-error = "#f27983"
+border = "#463969"
+border-active = "#bfa4f5"
+border-error = "#f27983"
+border-alpha = 1.0
+selection = "#45386c"
+selection-alpha = 0.55
+
+[image-picker]
+scrim = "#0b0814"
+scrim-alpha = 0.48
+text = "#e8e3f2"
+selected-border = "#bfa4f5"
+selected-border-alpha = 1.0
+unselected-border = "#463969"
+unselected-border-alpha = 0.50

@@ -1,0 +1,38 @@
+# Solitary Vigil (孤燈守夜) — Standalone Theme for Ghostty
+# Deep midnight-plum chrome paired with a dusky-purple terminal canvas (#1F1932),
+# moonlit lilac accents, and a warm rooftop lantern-gold cursor.
+#
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp extras/ghostty/solitary-vigil ~/.config/ghostty/themes/solitary-vigil
+# Activate in ~/.config/ghostty/config:
+#   theme = solitary-vigil
+
+background = #1F1932
+foreground = #E8E3F2
+
+cursor-color = #F3C46B
+cursor-text = #120E1F
+
+selection-background = #45386C
+selection-foreground = #F6F3FC
+
+split-divider-color = #463969
+
+palette = 0=#161126
+palette = 1=#F27983
+palette = 2=#78C9A4
+palette = 3=#F3C46B
+palette = 4=#82B6F0
+palette = 5=#BFA4F5
+palette = 6=#68CED9
+palette = 7=#D6CEE6
+
+palette = 8=#9084AE
+palette = 9=#FA959E
+palette = 10=#94DCB9
+palette = 11=#FAD88E
+palette = 12=#9FC9F7
+palette = 13=#D4C0FA
+palette = 14=#88DFE8
+palette = 15=#F6F3FC

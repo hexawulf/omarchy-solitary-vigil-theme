@@ -66,7 +66,7 @@ The switch works for every Omarchy theme with an animated wallpaper. It stays se
 
 Every token comes from regional pigment samples of the wallpaper. Deep midnight plum (`#120E1F`) anchors the top bar and recessed chrome. Terminals and shell popups use a lighter dusky-purple canvas (`#1F1932`, `OKLCH L=0.234`) so long coding sessions stay clear without flat black.
 
-Primary body text reaches `13.43:1` on the canvas, which passes WCAG 2.1 AAA. Selected text reaches `9.41:1` on its moonlit violet wash (`1.64:1` against the canvas). All six normal ANSI colors pass AA (`6.30:1` minimum) with a `41.4` degree minimum OKLCH hue separation. Top-bar accent (`8.88:1`) and muted labels (`6.55:1`) also pass AA.
+Primary body text reaches `13.43:1` on the canvas, which passes WCAG 2.1 AAA. Selected text reaches `9.41:1` on its moonlit violet wash (`1.64:1` against the canvas). All six normal ANSI colors pass AA (`5.04:1` minimum) with a `41.4` degree minimum OKLCH hue separation. Top-bar accent (`8.88:1`) and muted labels (`6.55:1`) also pass AA.
 
 ### Surfaces, text, and borders
 
@@ -91,19 +91,19 @@ Primary body text reaches `13.43:1` on the canvas, which passes WCAG 2.1 AAA. Se
 
 | Slot | Name | Hex | OKLCH | On canvas | On bar | Artwork source |
 |---|---|---|---|---|---|---|
-| `0` | Black | `#161126` | `oklch(0.196 0.0416 293.1)` | 1.09:1 | 1.03:1 | Shadowed midnight plum panel |
-| `1` | Red | `#F27983` | `oklch(0.718 0.1487 16.4)` | 6.30:1 | 7.07:1 | Distant spire aviation beacon |
+| `0` | Black | `#1F1932` | `oklch(0.234 0.0475 293.4)` | 1.00:1 | 1.12:1 | Mid violet night sky (`background`) |
+| `1` | Red | `#FE6270` | `oklch(0.700 0.1898 18.2)` | 5.79:1 | 6.49:1 | Distant spire aviation beacon |
 | `2` | Green | `#78C9A4` | `oklch(0.773 0.0967 163.3)` | 8.60:1 | 9.64:1 | Jacket olive-mint and transit glow |
 | `3` | Yellow | `#F3C46B` | `oklch(0.844 0.1200 81.9)` | 10.39:1 | 11.66:1 | Caged brass lantern core |
-| `4` | Blue | `#82B6F0` | `oklch(0.762 0.1003 251.8)` | 7.96:1 | 8.93:1 | Twilight skyline periwinkle |
+| `4` | Blue | `#4391D7` | `oklch(0.640 0.1304 248.4)` | 5.04:1 | 5.66:1 | Twilight skyline sapphire |
 | `5` | Magenta | `#BFA4F5` | `oklch(0.772 0.1166 299.0)` | 7.92:1 | 8.88:1 | Alien planet crescent lilac |
 | `6` | Cyan | `#68CED9` | `oklch(0.794 0.0961 204.7)` | 9.18:1 | 10.30:1 | Megacity canyon highway trail |
-| `7` | White | `#D6CEE6` | `oklch(0.865 0.0339 300.9)` | 11.12:1 | 12.48:1 | Porcelain leg-plate highlight |
-| `8` | Bright black | `#9084AE` | `oklch(0.639 0.0634 297.7)` | 4.90:1 | 5.50:1 | Steel truss and violet rain mist |
+| `7` | White | `#E8E3F2` | `oklch(0.924 0.0208 301.1)` | 13.43:1 | 15.07:1 | Moonlit lilac-ivory (`foreground`) |
+| `8` | Bright black | `#9E92B8` | `oklch(0.683 0.0567 299.3)` | 5.84:1 | 6.55:1 | Alien crescent mist (`muted`) |
 | `9` | Bright red | `#FA959E` | `oklch(0.777 0.1217 14.6)` | 7.93:1 | 8.89:1 | Bright spire beacon crimson |
 | `10` | Bright green | `#94DCB9` | `oklch(0.837 0.0876 162.7)` | 10.61:1 | 11.91:1 | Pale rain-mist mint |
 | `11` | Bright yellow | `#FAD88E` | `oklch(0.895 0.0999 85.8)` | 12.29:1 | 13.78:1 | Lantern filament highlight |
-| `12` | Bright blue | `#9FC9F7` | `oklch(0.822 0.0790 251.1)` | 9.79:1 | 10.98:1 | Bright twilight periwinkle |
+| `12` | Bright blue | `#82B6F0` | `oklch(0.762 0.1003 251.8)` | 7.96:1 | 8.93:1 | Bright twilight periwinkle |
 | `13` | Bright magenta | `#D4C0FA` | `oklch(0.844 0.0824 300.4)` | 10.23:1 | 11.48:1 | Bright crescent lavender |
 | `14` | Bright cyan | `#88DFE8` | `oklch(0.852 0.0849 204.2)` | 11.07:1 | 12.42:1 | Bright canyon neon mist |
 | `15` | Bright white | `#F6F3FC` | `oklch(0.969 0.0123 301.3)` | 15.40:1 | 17.27:1 | Steaming ramen highlight |

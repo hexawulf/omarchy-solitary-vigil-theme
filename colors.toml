@@ -1,6 +1,6 @@
-# Solitary Vigil (孤燈守夜) — Omarchy Linux 4.6 Dark Theme
-# Deep midnight-plum chrome paired with a slightly lighter dusky-purple terminal
-# canvas (#1F1932), moonlit lilac focus accents, and warm rooftop lantern gold.
+# Solitary Vigil (孤燈守夜) - Omarchy 4.6 Dark Theme
+# Midnight-plum chrome with a #1F1932 dusky-purple canvas,
+# moonlit lilac accents, and warm rooftop lantern gold.
 
 mode = "dark"
 
@@ -22,12 +22,12 @@ dark_foreground = "#9e92b8"
 light_foreground = "#c6bcd8"
 bright_foreground = "#f6f3fc"
 
-red = "#f27983"
+red = "#fe6270"
 yellow = "#f3c46b"
 orange = "#eb9e52"
 green = "#78c9a4"
 cyan = "#68ced9"
-blue = "#82b6f0"
+blue = "#4391d7"
 magenta = "#bfa4f5"
 brown = "#cfa37b"
 
@@ -35,7 +35,7 @@ bright_red = "#fa959e"
 bright_yellow = "#fad88e"
 bright_green = "#94dcb9"
 bright_cyan = "#88dfe8"
-bright_blue = "#9fc9f7"
+bright_blue = "#82b6f0"
 bright_magenta = "#d4c0fa"
 
 icon_mark = "#bfa4f5"

@@ -4,6 +4,8 @@
 
 A dark purple theme for [Omarchy Linux](https://omarchy.org/) 4.6, built from a nocturnal rooftop scene over a misty megacity. It includes a 4K arrival intro, a 4K animated wallpaper loop with drifting night clouds, a standalone [Ghostty](https://ghostty.org/) theme, and a steaming ramen pixel-art [Fastfetch](https://github.com/fastfetch-cli/fastfetch) layout.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/solitary-vigil)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-BFA4F5?style=flat-square&labelColor=120E1F)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark%20Violet-F3C46B?style=flat-square&labelColor=120E1F)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-68CED9?style=flat-square&labelColor=120E1F)](#color-palette)
